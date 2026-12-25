@@ -1,0 +1,4 @@
+RPLCD
+RPi.GPIO
+smbus2
+pyserial
